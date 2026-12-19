@@ -8,6 +8,3 @@ data/*.db
 .agents/
 
 evaluation/results/
-!evaluation/results/
-!evaluation/results/evaluation_template_*.csv
-evaluation/results/reference_snapshot_*.json
